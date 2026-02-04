@@ -1,0 +1,4 @@
+﻿  HW9_1.c
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW9\HW9_1\HW9_1.c(9,12): warning C4244: '함수': 'time_t'에서 'unsigned int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW9\HW9_1\HW9_1.c(7,33): warning C4101: 'op1' :참조되지 않은 지역 변수입니다.
+  HW9_1.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW9\x64\Debug\HW9_1.exe

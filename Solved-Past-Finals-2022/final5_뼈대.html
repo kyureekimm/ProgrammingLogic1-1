@@ -1,0 +1,57 @@
+<!--컴퓨터학과 20220746 김규리-->
+<!-- 이벤트-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>final5.html</title>
+    <style>
+        #container  { width: 250px; margin: auto; }
+		img         { border: 1px solid; }
+		.small      { width: 50px; height: 50px; }
+		#big        { width: 250px; height: 250px; }
+        #small-pic img:hover {cursor: pointer;}	
+	</style>
+</head>
+<body>
+    <div id="container">
+        <div id="small-pic">
+            <img src="images/img2_s.png" big_src="images/img2_b.png" class="small">
+            <img src="images/img3_s.png" big_src="images/img3_b.png" class="small">
+            <img src="images/img4_s.png" big_src="images/img4_b.png" class="small">
+            <img src="images/img5_s.png" big_src="images/img5_b.png" class="small">
+        </div>
+        <div>
+            <img src="images/img2_b.png" id="big">
+            <p id="word">큰 이미지 위에 마우스 올려봐</p>
+        </div>
+    </div> 
+    <script>
+        var small = document.querySelector(".small");
+        var big = document.querySelector("#big");
+        
+
+        small.addEventListener("click", changePic);
+
+        function changePic() {
+            big.src = small.src;
+        }
+
+        big.addEventListener("mouseover", changeWord);
+        big.addEventListener("mouseout", originWord);
+        
+        function changeWord() {
+            var word = document.querySelector("#word");
+            word.innerText = big.src;
+        }
+
+        function originWord() {
+            word.innerText = "큰 이미지 위에 마우스 올려봐";
+        }
+
+        
+    </script>
+</body>
+</html>

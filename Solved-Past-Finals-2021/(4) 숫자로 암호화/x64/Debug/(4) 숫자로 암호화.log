@@ -1,0 +1,4 @@
+﻿  4.c
+C:\Users\kyure\OneDrive\바탕 화면\프논이\2021학기말문제\(4) 숫자로 암호화\4.c(16,6): warning C4101: 'i' :참조되지 않은 지역 변수입니다.
+C:\Users\kyure\OneDrive\바탕 화면\프논이\2021학기말문제\(4) 숫자로 암호화\4.c(25,39): warning C4028: 정식 매개 변수 2이(가) 선언과 다릅니다.
+  (4) 숫자로 암호화.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\2021학기말문제\x64\Debug\(4) 숫자로 암호화.exe

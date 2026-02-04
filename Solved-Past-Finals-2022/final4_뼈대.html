@@ -1,0 +1,62 @@
+<!--컴퓨터학과 20220746 김규리-->
+<!-- date 내장 객체-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>final4.html</title>
+    <style>
+        * {box-sizing: border-box;}
+        h1 {text-align: center;}
+        div {
+            margin: 0px auto;
+            width:300px;
+            height:300px;
+            border: 1px solid;
+            border-radius: 300px;;
+            text-align:center;
+            padding: 80px 0px;
+        }
+        p {font-size: 1.4em;
+            color: white;
+        }
+        p#box2 {font-size: 2em;}
+    </style>
+</head>
+<body>
+    <h1>지금은...</h1>
+    <div id="div">
+        <p id="box1">여기에 날짜 표시</p>
+        <p id="box2">여기에 시간 표시</p>
+    </div>
+    
+    <script>
+        var day = ["월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"]
+        var now = new Date();
+
+        var date = document.querySelector("#box1");
+        var time = document.querySelector("#box2");
+        var circle = document.querySelector("#div");
+
+        date.innerHTML = document.write(now.getFullYear() + "년 " + now.getMonth() + "월 " + now.getDate() + "일 " + now.getDay() + "요일");
+        if (now.getDay() == 1)
+            circle.style.backgroundColor = "orange";
+        else if (now.getDay() == 2)
+            circle.style.backgroundColor = "yellow";
+        else if (now.getDay() == 3)
+            circle.style.backgroundColor = "green";
+        else if (now.getDay() == 4)
+            circle.style.backgroundColor = "blue";
+        else if (now.getDay() == 5)
+            circle.style.backgroundColor = "deepblue";
+        else if (now.getDay() == 6)
+            circle.style.backgroundColor = "purple";
+        else if (now.getDay() == 0)
+            circle.style.backgroundColor = "red";
+        document.write("<br>");
+        time.innerHTML = document.write(now.getHours() +": " + now.getMinutes() + ": " + now.getSeconds());
+    </script>
+</body>
+</html>

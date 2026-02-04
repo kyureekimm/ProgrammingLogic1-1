@@ -1,0 +1,43 @@
+<!--컴퓨터학과 20220746 김규리-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>final2.html</title>
+</head>
+<body>
+    <h1>문제2: 배열</h1>
+    <hr>    
+    <script>
+        var del = parseInt(prompt("삭제하고 싶은 원소(데이터)의 인덱스를 입력하시오"));
+        var randomNum = Math.random() * 100;
+
+        document.write("**10개의 난수로 생성된 배열:");
+        var data = [];
+        var str = "";
+        for (var i = 0; i < 10; i++) {
+            data = Math.floor(Math.random() * 100);
+            document.write(data +",");
+        }
+        document.write("<br>");
+       
+        document.write("** 배열을 오름차순 정렬한 결과: ");
+        
+        document.write(sum.sort(function(a, b) {return a - b;}) + ",");
+        
+        document.write("<br");
+
+        document.write("** 인덱스" + del + "번호 번 자리 데이터" + data[del] + "삭제");
+        
+        
+        var newData = data.splice(3,1);  //인덱스값, 삭제할 요소 개수
+
+        document.write("** 40를 삭제한 후 배열 데이터:");
+
+        document.write(newData + "," +"<br>");
+        document.write("배열의 크기: " + newData.length);
+    </script>
+</html>
+</body>

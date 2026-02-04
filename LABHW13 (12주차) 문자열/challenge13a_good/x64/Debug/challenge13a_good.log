@@ -1,0 +1,4 @@
+﻿  challenge13a_good.c
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW13\challenge13a_good\challenge13a_good.c(7,9): warning C4101: 'len1' :참조되지 않은 지역 변수입니다.
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW13\challenge13a_good\challenge13a_good.c(7,15): warning C4101: 'len2' :참조되지 않은 지역 변수입니다.
+  challenge13a_good.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW13\x64\Debug\challenge13a_good.exe

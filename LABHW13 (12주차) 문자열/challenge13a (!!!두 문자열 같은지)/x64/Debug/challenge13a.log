@@ -1,0 +1,3 @@
+﻿  challenge13a.c
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW13\challenge13a\challenge13a.c(6,21): warning C4101: 'same' :참조되지 않은 지역 변수입니다.
+  challenge13a.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW13\x64\Debug\challenge13a.exe

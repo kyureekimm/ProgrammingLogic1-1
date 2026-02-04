@@ -1,0 +1,4 @@
+﻿  HW7_5.c
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW7\HW7_5\HW7_5.c(5,14): warning C4101: 'result' :참조되지 않은 지역 변수입니다.
+C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW7\HW7_5\HW7_5.c(5,11): warning C4101: 'i' :참조되지 않은 지역 변수입니다.
+  HW7_5.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW7\x64\Debug\HW7_5.exe
