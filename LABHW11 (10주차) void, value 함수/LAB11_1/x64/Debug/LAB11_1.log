@@ -1,3 +1,0 @@
-﻿  LAB11_1.c
-C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW11\LAB11_1\LAB11_1.c(6,54): warning C4013: 'sum1ToN'이(가) 정의되지 않았습니다. extern은 int형을 반환하는 것으로 간주합니다.
-  LAB11_1.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW11\x64\Debug\LAB11_1.exe

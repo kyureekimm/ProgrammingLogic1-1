@@ -1,4 +1,0 @@
-﻿  HW.c
-C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW11\HW\HW.c(16,37): warning C4244: '함수': '__int64'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
-C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW11\HW\HW.c(23,23): warning C4028: 정식 매개 변수 1이(가) 선언과 다릅니다.
-  HW.vcxproj -> C:\Users\kyure\OneDrive\바탕 화면\프논이\LABHW11\x64\Debug\HW.exe
